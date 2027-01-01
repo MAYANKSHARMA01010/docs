@@ -1778,7 +1778,40 @@ to read the relationship indicator, and how to diagnose results that look wrong.
 &lt;/h2&gt;
 &lt;p&gt;A support request never leaves your browser for a third party. Kanvas submits the form to Meshery Server, which forwards it to your provider&amp;rsquo;s support intake:&lt;/p&gt;</description></item><item><title>Notification Preferences</title><link>/cloud/concepts/identity-and-security/users/notification-preferences/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/cloud/concepts/identity-and-security/users/notification-preferences/</guid><description>&lt;p&gt;Layer5 Cloud sends email when something happens that involves you: you earn a badge, your role changes, someone comments on your design. Notification preferences decide which of those emails reach you. Preferences belong to your account, so they apply in every organization you belong to.&lt;/p&gt;
 &lt;p&gt;Email is the only channel. Layer5 Cloud has no per-event choice between email and another channel.&lt;/p&gt;
-&lt;p&gt;You need the &lt;strong&gt;View Profile&lt;/strong&gt; permission, which the default user role holds. The preferences are on your own account, and you cannot set them for anyone else.&lt;/p&gt;</description></item><item><title>v1.0.88-3</title><link>/kanvas/reference/releases/v1.0.88-3/</link><pubDate>Tue, 29 Dec 2026 05:58:34 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.88-3/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
+&lt;p&gt;You need the &lt;strong&gt;View Profile&lt;/strong&gt; permission, which the default user role holds. The preferences are on your own account, and you cannot set them for anyone else.&lt;/p&gt;</description></item><item><title>v1.0.435</title><link>/cloud/reference/releases/v1.0.435/</link><pubDate>Thu, 31 Dec 2026 22:48:57 +0000</pubDate><guid>/cloud/reference/releases/v1.0.435/</guid><description>&lt;h2 id="whats-changed" class="heading-link"&gt;
+ What&amp;rsquo;s Changed
+ &lt;a href="#whats-changed" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;feat(ci): give every workflow a make target and start workflows only by hand or on a release by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6902"&gt;https://github.com/layer5io/meshery-cloud/pull/6902&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a href="https://github.com/layer5io/meshery-cloud/compare/v1.0.434...v1.0.435"&gt;https://github.com/layer5io/meshery-cloud/compare/v1.0.434...v1.0.435&lt;/a&gt;&lt;/p&gt;</description></item><item><title>v1.0.434</title><link>/cloud/reference/releases/v1.0.434/</link><pubDate>Thu, 31 Dec 2026 22:22:27 +0000</pubDate><guid>/cloud/reference/releases/v1.0.434/</guid><description>&lt;h2 id="whats-changed" class="heading-link"&gt;
+ What&amp;rsquo;s Changed
+ &lt;a href="#whats-changed" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;feat(schedules): accept the YouTube subscribe action by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6884"&gt;https://github.com/layer5io/meshery-cloud/pull/6884&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;docs: add the object model reference and fix internal-site links by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6888"&gt;https://github.com/layer5io/meshery-cloud/pull/6888&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;test(router): name the history reads the contract declares before their routes ship by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6893"&gt;https://github.com/layer5io/meshery-cloud/pull/6893&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;fix(hooks): run the pre-commit UI lint only when UI files are staged by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6894"&gt;https://github.com/layer5io/meshery-cloud/pull/6894&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;fix(internal-site): clear the header, title every page, load pictures and check links on deploy by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6897"&gt;https://github.com/layer5io/meshery-cloud/pull/6897&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;feat(analytics): serve the analytics report as JSON, CSV or PDF by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6900"&gt;https://github.com/layer5io/meshery-cloud/pull/6900&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;test(e2e): give the checkout server address tests a limit that holds under load by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6906"&gt;https://github.com/layer5io/meshery-cloud/pull/6906&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;fix(support): send a signed-out browser on a case link to sign-in and back by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6896"&gt;https://github.com/layer5io/meshery-cloud/pull/6896&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a href="https://github.com/layer5io/meshery-cloud/compare/v1.0.433...v1.0.434"&gt;https://github.com/layer5io/meshery-cloud/compare/v1.0.433...v1.0.434&lt;/a&gt;&lt;/p&gt;</description></item><item><title>v1.0.433</title><link>/cloud/reference/releases/v1.0.433/</link><pubDate>Thu, 31 Dec 2026 19:10:35 +0000</pubDate><guid>/cloud/reference/releases/v1.0.433/</guid><description>&lt;h2 id="whats-changed" class="heading-link"&gt;
+ What&amp;rsquo;s Changed
+ &lt;a href="#whats-changed" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;feat(analytics): apply a plan&amp;rsquo;s history window on every history read by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6872"&gt;https://github.com/layer5io/meshery-cloud/pull/6872&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;feat(analytics): close stored periods and serve the history reads as MCP tools by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6874"&gt;https://github.com/layer5io/meshery-cloud/pull/6874&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;feat(media): keep Blowhorn-owned media copies and apply the removal setting by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6880"&gt;https://github.com/layer5io/meshery-cloud/pull/6880&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;refactor(api): encode cursor page types directly now that schemas omits a nil nextCursor by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6877"&gt;https://github.com/layer5io/meshery-cloud/pull/6877&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;test(ui): exempt the four new generated mutations from the bridge ratchet by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6883"&gt;https://github.com/layer5io/meshery-cloud/pull/6883&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;chore(deploy): turn on platform credential sealing in staging and development by @leecalcote in &lt;a href="https://github.com/layer5io/meshery-cloud/pull/6879"&gt;https://github.com/layer5io/meshery-cloud/pull/6879&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a href="https://github.com/layer5io/meshery-cloud/compare/v1.0.432...v1.0.433"&gt;https://github.com/layer5io/meshery-cloud/compare/v1.0.432...v1.0.433&lt;/a&gt;&lt;/p&gt;</description></item><item><title>v1.0.88-3</title><link>/kanvas/reference/releases/v1.0.88-3/</link><pubDate>Tue, 29 Dec 2026 05:58:34 +0000</pubDate><guid>/kanvas/reference/releases/v1.0.88-3/</guid><description>&lt;h2 id="whats-new" class="heading-link"&gt;
  What&amp;rsquo;s New
  &lt;a href="#whats-new" class="heading-anchor" aria-label="Permalink to this heading"&gt;🔗&lt;/a&gt;
 &lt;/h2&gt;
@@ -32050,6 +32083,11 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
+ 
+ 
+ 
 
  
  &lt;h2&gt;Catalog Permissions&lt;/h2&gt;
@@ -32730,6 +32768,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -34781,6 +34821,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -36272,6 +36314,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -36789,6 +36833,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -37879,6 +37925,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -38620,6 +38668,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -39066,6 +39116,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -41102,6 +41154,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -42843,6 +42897,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -43885,6 +43941,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -45075,6 +45133,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -46099,6 +46159,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -47557,6 +47619,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -48611,6 +48675,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -50289,6 +50355,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -50744,6 +50812,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -51646,6 +51716,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -52111,6 +52183,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -52628,6 +52702,8 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -53097,6 +53173,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -53971,6 +54049,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  
@@ -54976,6 +55056,133 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ &lt;tr&gt;
+ 
+ 
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ Manage report schedules
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ Create, change or delete a schedule that emails analytics reports to addresses outside the organization
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ❌
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ✅
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ❌
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ❌
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ✅
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ❌
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ✅
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ &lt;td&gt;
+ 
+ 
+ ✅
+ 
+ 
+ &lt;/td&gt;
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &lt;/tr&gt;
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  
@@ -55465,6 +55672,8 @@ Thank you to our contributors for making this release possible:
  
  
  &lt;/tr&gt;
+ 
+ 
  
  
  &lt;/tbody&gt;
@@ -69071,6 +69280,112 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  &lt;/div&gt;
@@ -82630,6 +82945,122 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ &lt;tr&gt;
+ &lt;td&gt;Manage report schedules &lt;/td&gt;
+ &lt;td&gt;Create, change or delete a schedule that emails analytics reports to addresses outside the organization&lt;/td&gt;
+ &lt;/tr&gt;
+ 
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  &lt;/div&gt;
@@ -95549,6 +95980,112 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  &lt;/div&gt;
@@ -95639,6 +96176,112 @@ Thank you to our contributors for making this release possible:
  &lt;/tr&gt;
  &lt;/thead&gt;
  &lt;tbody&gt;
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
  
  
  
@@ -122227,6 +122870,122 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ &lt;tr&gt;
+ &lt;td&gt;Manage report schedules &lt;/td&gt;
+ &lt;td&gt;Create, change or delete a schedule that emails analytics reports to addresses outside the organization&lt;/td&gt;
+ &lt;/tr&gt;
+ 
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  &lt;/div&gt;
@@ -128419,6 +129178,112 @@ Thank you to our contributors for making this release possible:
  &lt;td&gt;View Organizations &lt;/td&gt;
  &lt;td&gt;See all organizations of which you are an administrator. See all members of those organizations.&lt;/td&gt;
  &lt;/tr&gt;
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
  
  
  
@@ -149305,6 +150170,122 @@ Thank you to our contributors for making this release possible:
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ &lt;tr&gt;
+ &lt;td&gt;Manage report schedules &lt;/td&gt;
+ &lt;td&gt;Create, change or delete a schedule that emails analytics reports to addresses outside the organization&lt;/td&gt;
+ &lt;/tr&gt;
+ 
+ 
+ 
  &lt;/tbody&gt;
  &lt;/table&gt;
  &lt;/div&gt;
@@ -163401,6 +164382,122 @@ Thank you to our contributors for making this release possible:
  
 
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ &lt;tr&gt;
+ &lt;td&gt;Manage report schedules &lt;/td&gt;
+ &lt;td&gt;Create, change or delete a schedule that emails analytics reports to addresses outside the organization&lt;/td&gt;
+ &lt;/tr&gt;
  
  
  
